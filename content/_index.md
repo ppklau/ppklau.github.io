@@ -6,6 +6,6 @@ draft: false
 
 # Patrick Lau
 
-**Vice President | Automation & Technology Leadership**
+**Network Automation & Platform Engineering Leadership**
 
-Leading firmwide Generative AI strategy, governance and adoption for global financial institutions. 20+ years of experience spanning automation, AI platforms, cybersecurity and enterprise infrastructure.
+Network automation and platform engineering leader with 20+ years in global financial services, combining hands-on network engineering with software development, DevOps and SRE.
